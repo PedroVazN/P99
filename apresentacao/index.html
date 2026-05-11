@@ -3,263 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SENAI Sentinela P99 — Latência industrial que você pode confiar</title>
+  <title>Atividade 7 — Resultados · SENAI</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 </head>
 <body>
   <header class="topbar">
-    <div class="topbar-strip"></div>
     <div class="container topbar-inner">
-      <a class="brand" href="#">
-        <span class="brand-logo">SENAI</span>
-        <span class="brand-sep"></span>
-        <span class="brand-product">Sentinela P99</span>
-      </a>
-      <nav>
-        <a href="#problema">O problema</a>
-        <a href="#solucao">A solução</a>
-        <a href="#evidencia">Evidência</a>
-        <a href="#planos">Planos</a>
-        <a href="#contato">Contato</a>
-      </nav>
-      <a class="btn btn-primary" href="#contato">Solicitar demonstração</a>
+      <span class="logo">SENAI</span>
+      <span class="topbar-label">Lab 2 · Atividade 7</span>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="container hero-inner">
-      <div class="hero-text">
-        <span class="kicker">SENAI · Soluções para a Indústria 4.0</span>
-        <h1>A latência que sua fábrica <em>realmente</em> está sentindo<br/><span class="hl">não está na média.</span></h1>
-        <p class="lede">
-          O <strong>SENAI Sentinela&nbsp;P99</strong> monitora o pior 1% da sua rede industrial — exatamente o que paralisa máquinas, perde peças e gera incidente. Em 30 dias instrumentamos sua linha e mostramos a verdade que o painel de média esconde.
-        </p>
-        <div class="hero-actions">
-          <a href="#contato" class="btn btn-primary">Solicitar demonstração</a>
-          <a href="#evidencia" class="btn btn-outline">Ver caso técnico</a>
-        </div>
-        <ul class="hero-bullets">
-          <li><span class="check">✓</span> Instalação em até 30 dias</li>
-          <li><span class="check">✓</span> Compatível com HTTP, MQTT e OPC UA</li>
-          <li><span class="check">✓</span> Equipe SENAI certificada</li>
-        </ul>
+  <main class="container">
+    <section class="cover">
+      <h1>O “Falso Amigo”:<br/>a média esconde o pico</h1>
+      <p class="lead">100 mensagens. 99 chegam em 10&nbsp;ms. 1 demora 2&nbsp;000&nbsp;ms.</p>
+    </section>
+
+    <section class="results">
+      <div class="metric">
+        <span class="label">Média</span>
+        <span class="value">209<small>&nbsp;ms</small></span>
       </div>
-
-      <aside class="hero-card">
-        <div class="hero-card-head">
-          <span class="status-dot"></span>
-          <span class="hero-card-title">Linha 03 · em produção</span>
-          <span class="hero-card-tag">ao vivo</span>
-        </div>
-        <div class="hero-card-body">
-          <div class="metric-row">
-            <div>
-              <span class="metric-label">Média</span>
-              <span class="metric-big ok">209<small>&nbsp;ms</small></span>
-              <span class="metric-foot">parece saudável</span>
-            </div>
-            <div>
-              <span class="metric-label">P99</span>
-              <span class="metric-big bad">2.000<small>&nbsp;ms</small></span>
-              <span class="metric-foot">o pico real</span>
-            </div>
-          </div>
-          <div class="hero-card-alert">
-            <strong>1 em cada 100</strong> requisições levou <strong>2 segundos</strong>.<br/>
-            Se for um comando crítico, é parada de máquina.
-          </div>
-        </div>
-      </aside>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="container band-inner">
-      <span>Apoiado por</span>
-      <strong>SENAI</strong>
-      <span class="sep">·</span>
-      <strong>FIESP</strong>
-      <span class="sep">·</span>
-      <strong>ABIMAQ</strong>
-      <span class="sep">·</span>
-      <strong>Indústria 4.0 Brasil</strong>
-    </div>
-  </section>
-
-  <section id="problema" class="section">
-    <div class="container">
-      <span class="eyebrow">O problema</span>
-      <h2>Sua indústria está medindo a coisa errada</h2>
-      <p class="section-lead">Quase todo dashboard de chão de fábrica reporta a <strong>média</strong> de latência. É confortável, é fácil, e é falso.</p>
-
-      <div class="grid grid-3">
-        <article class="card">
-          <div class="icon-warn">!</div>
-          <h3>A média esconde picos</h3>
-          <p>Centenas de leituras boas diluem 1 leitura de 2 segundos. O número entregue ao gestor parece OK; a operação não está.</p>
-        </article>
-        <article class="card">
-          <div class="icon-warn">!</div>
-          <h3>O 1% pior é o que para a linha</h3>
-          <p>Em 10.000 mensagens/hora, 1% são <strong>100 eventos críticos por hora</strong>. Cada um pode ser uma peça perdida ou um comando atrasado.</p>
-        </article>
-        <article class="card">
-          <div class="icon-warn">!</div>
-          <h3>O dashboard "verde" mascara incidente</h3>
-          <p>Quando o pico atinge um comando de segurança, ninguém percebe. O painel continua mostrando <em>"média 20&nbsp;ms"</em>. Até a auditoria.</p>
-        </article>
+      <div class="metric">
+        <span class="label">Mediana</span>
+        <span class="value">10<small>&nbsp;ms</small></span>
       </div>
-    </div>
-  </section>
-
-  <section id="solucao" class="section section-light">
-    <div class="container">
-      <span class="eyebrow">A solução</span>
-      <h2>SENAI Sentinela P99: o monitor que olha onde dói</h2>
-      <p class="section-lead">Uma plataforma compacta que se conecta ao seu broker MQTT ou API HTTP, mede cada requisição e te entrega P95, P99 e máximo em tempo real — não só média.</p>
-
-      <div class="grid grid-3">
-        <article class="card card-step">
-          <div class="step">01</div>
-          <h3>Instrumentação leve</h3>
-          <p>Agente Python que roda na borda. Sem alteração de código nas máquinas. Compatível com HTTP, MQTT QoS&nbsp;0/1/2 e OPC&nbsp;UA.</p>
-        </article>
-        <article class="card card-step">
-          <div class="step">02</div>
-          <h3>Métricas que importam</h3>
-          <p>Histograma completo, percentis (P50, P95, P99), máximo e taxa de erro. Alarmes baseados em <strong>P99</strong>, não em média.</p>
-        </article>
-        <article class="card card-step">
-          <div class="step">03</div>
-          <h3>Plano de ação</h3>
-          <p>Em 30 dias entregamos o diagnóstico de latência da sua linha, os SLAs sugeridos e o roteiro de melhorias de QoS e topologia.</p>
-        </article>
+      <div class="metric">
+        <span class="label">P95</span>
+        <span class="value danger">2.000<small>&nbsp;ms</small></span>
       </div>
-    </div>
-  </section>
-
-  <section id="evidencia" class="section section-dark">
-    <div class="container">
-      <span class="eyebrow light">Estudo de caso</span>
-      <h2>100 mensagens. 99 chegam em 10&nbsp;ms. Uma demora 2&nbsp;segundos.</h2>
-      <p class="section-lead light">Esse é o cenário canônico do nosso laboratório. A média conforta. O P99 denuncia.</p>
-
-      <div class="metrics">
-        <div class="metric">
-          <span class="metric-label">Média</span>
-          <span class="metric-value ok">209<small>&nbsp;ms</small></span>
-          <span class="metric-hint">"Tudo certo"</span>
-        </div>
-        <div class="metric">
-          <span class="metric-label">Mediana (P50)</span>
-          <span class="metric-value ok">10<small>&nbsp;ms</small></span>
-          <span class="metric-hint">Robusta a outliers</span>
-        </div>
-        <div class="metric">
-          <span class="metric-label">P95</span>
-          <span class="metric-value bad">2.000<small>&nbsp;ms</small></span>
-          <span class="metric-hint">Captura a cauda</span>
-        </div>
-        <div class="metric featured">
-          <span class="metric-label">P99 / Máximo</span>
-          <span class="metric-value bad">2.000<small>&nbsp;ms</small></span>
-          <span class="metric-hint">↑ a verdade do sistema</span>
-        </div>
+      <div class="metric">
+        <span class="label">P99 / Máximo</span>
+        <span class="value danger">2.000<small>&nbsp;ms</small></span>
       </div>
+    </section>
 
-      <div class="chart-card">
-        <div class="chart-card-head">
-          <h3>Latência por mensagem</h3>
-          <span class="chart-legend"><span class="legend-dot dark"></span>amostra · <span class="legend-dot red"></span>outlier (P99/máx)</span>
-        </div>
-        <div class="chart-wrap">
-          <canvas id="chartLatencia"></canvas>
-        </div>
+    <section class="chart-section">
+      <div class="chart-wrap">
+        <canvas id="chartLatencia"></canvas>
       </div>
+    </section>
 
-      <blockquote class="impact">
-        <p>“A média diz que a rede está saudável. O P99 mostra que, uma vez a cada 100 mensagens, a fábrica para.”</p>
-        <cite>Equipe SENAI Sentinela P99</cite>
-      </blockquote>
-    </div>
-  </section>
-
-  <section id="planos" class="section">
-    <div class="container">
-      <span class="eyebrow">Planos</span>
-      <h2>Comece pequeno. Escale quando provarmos o valor.</h2>
-
-      <div class="grid grid-3 plans">
-        <article class="plan">
-          <h3>Diagnóstico</h3>
-          <p class="plan-desc">Uma linha de produção. Relatório técnico em 15 dias.</p>
-          <p class="plan-price">a partir de <strong>R$ 4.900</strong></p>
-          <ul>
-            <li>Instrumentação de até 50 sensores</li>
-            <li>Relatório com P50 / P95 / P99 / máximo</li>
-            <li>Recomendações de SLA por tipo de dado</li>
-            <li>Apresentação executiva</li>
-          </ul>
-          <a class="btn btn-outline" href="#contato">Quero esse</a>
-        </article>
-        <article class="plan plan-featured">
-          <span class="plan-tag">Mais escolhido</span>
-          <h3>Implantação</h3>
-          <p class="plan-desc">Uma planta. Dashboards e alarmes em produção.</p>
-          <p class="plan-price">sob consulta</p>
-          <ul>
-            <li>Tudo do plano Diagnóstico</li>
-            <li>Dashboards Grafana / Power BI</li>
-            <li>Alarmes em P99 e máximo</li>
-            <li>Treinamento de equipe SENAI</li>
-          </ul>
-          <a class="btn btn-primary" href="#contato">Solicitar proposta</a>
-        </article>
-        <article class="plan">
-          <h3>Operação contínua</h3>
-          <p class="plan-desc">Monitoria gerenciada 24×7 pela equipe SENAI.</p>
-          <p class="plan-price">mensal</p>
-          <ul>
-            <li>Tudo do plano Implantação</li>
-            <li>Equipe SENAI on-call</li>
-            <li>Revisão trimestral de SLA</li>
-            <li>SLA contratual com indenização</li>
-          </ul>
-          <a class="btn btn-outline" href="#contato">Falar com consultor</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="contato" class="cta">
-    <div class="container cta-inner">
-      <div>
-        <span class="eyebrow light">Vamos conversar</span>
-        <h2>Receba o diagnóstico da sua linha em 30 dias</h2>
-        <p>Um especialista SENAI entra em contato em até 2 dias úteis com um plano sob medida para a sua indústria.</p>
-      </div>
-      <div class="cta-box">
-        <a class="btn btn-light" href="mailto:sentinelap99@senai.br">sentinelap99@senai.br</a>
-        <a class="btn btn-ghost-light" href="tel:+551130000000">(11) 3000-0000</a>
-        <span class="cta-foot">Atendimento de seg. a sex. · 8h às 18h</span>
-      </div>
-    </div>
-  </section>
+    <section class="conclusion">
+      <p>A média de <strong>209&nbsp;ms</strong> parece saudável, mas <strong>1 em cada 100</strong> mensagens levou <strong>2 segundos</strong>. Se for um comando crítico, a fábrica para.</p>
+      <p class="rule"><strong>Use P99, não média.</strong></p>
+    </section>
+  </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="brand-logo small">SENAI</span>
-        <span>Sentinela P99 · Soluções para a Indústria 4.0</span>
-      </div>
-      <div class="footer-credits">
-        Solução desenvolvida por <strong>Pedro Vaz</strong> &nbsp;e&nbsp; <strong>Natha Ferreira</strong>
-      </div>
-      <small>© 2026 SENAI · Material acadêmico de apresentação · Marca de produto fictícia (Sentinela P99) para fins de estudo</small>
+    <div class="container">
+      Pedro Vaz &nbsp;·&nbsp; Natha Ferreira
     </div>
   </footer>
 
