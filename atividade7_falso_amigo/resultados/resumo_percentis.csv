@@ -1,0 +1,2 @@
+cenario,n,media_ms,mediana_ms,p95_ms,p99_ms,max_ms
+Exemplo do roteiro (9x 10ms + 1x 2000ms),10,209.0,10.0,2000.0,2000.0,2000.0
